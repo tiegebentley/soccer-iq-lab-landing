@@ -1,0 +1,28 @@
+{
+  "template": "default",
+  "language": "English",
+  "heading": "Soccer IQ Lab",
+  "siteName": "soccer-iq-lab",
+  "colorMode": "dark",
+  "heroStatement": "Train the 10% of your game in your head.",
+  "features": "Decision Training, Positional Maps, Ghost Player AI",
+  "benefits": "Read the game, Find space, Play with confidence",
+  "includeFaq": true,
+  "contactEmail": "marcus@socceriqlab.com",
+  "ctaLink": "",
+  "pages": [
+    "home",
+    "privacy",
+    "terms"
+  ],
+  "colorPalette": "bold",
+  "typography": "professional",
+  "layout": "spacious",
+  "componentStyle": "rounded",
+  "interaction": "subtle",
+  "buttonStyle": "solid",
+  "contactLayout": "centered",
+  "iconStyle": "lucide",
+  "useAstraDesign": false,
+  "projectId": "0c10fcff-b12c-4fa2-b19c-8c3fb97bc52f"
+}
