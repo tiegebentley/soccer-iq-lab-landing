@@ -24,5 +24,7 @@
   "contactLayout": "centered",
   "iconStyle": "lucide",
   "useAstraDesign": false,
-  "projectId": "0c10fcff-b12c-4fa2-b19c-8c3fb97bc52f"
+  "projectId": "0c10fcff-b12c-4fa2-b19c-8c3fb97bc52f",
+  "domain": "thesocceriqlab.com",
+  "url": "https://thesocceriqlab.com"
 }
